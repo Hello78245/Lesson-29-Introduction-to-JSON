@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>
+            INTRO TO JSON
+        </title>
+    </head>
+    <body>
+        <h2>Intro to JSON</h2>
+        <p id="result"></p>
+        <script>
+         var myObj={name:"Samuel", Age:14, grade:8};
+         var myJSON=JSON.stringify(myObj); 
+         var newObj=JSON.parse(myJSON);
+         document.getElementById("result").innerHTML=newObj.name;
+        </script>
+    </body>
+</html>
